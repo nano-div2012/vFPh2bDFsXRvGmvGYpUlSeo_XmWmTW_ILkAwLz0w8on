@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Tedy simulator",
+  "packageName": "com.web2apk.tedysimulatorfm5r",
+  "orientation": "landscape",
+  "permissions": [
+    "notification",
+    "vibrate",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
